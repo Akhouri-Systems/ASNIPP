@@ -8,10 +8,10 @@
 
 <br>
 
-<a href="https://github.com/Akhouri-Systems/ASNIPP/stargazers"><img src="https://img.shields.io/github/stars/Akhouri-Systems/ASNIPP?style=for-the-badge&label=STARS&labelColor=000000&color=ffffff" alt="Stars"></a>
-<a href="https://github.com/Akhouri-Systems/ASNIPP/forks"><img src="https://img.shields.io/github/forks/Akhouri-Systems/ASNIPP?style=for-the-badge&label=FORKS&labelColor=000000&color=ffffff" alt="Forks"></a>
-<a href="https://github.com/Akhouri-Systems/ASNIPP/releases"><img src="https://img.shields.io/github/downloads/Akhouri-Systems/ASNIPP/total?style=for-the-badge&label=DOWNLOADS&labelColor=000000&color=ffffff" alt="Downloads"></a>
-<img src="https://img.shields.io/badge/PLATFORM-WINDOWS-000000?style=for-the-badge&labelColor=000000&color=ffffff" alt="Windows">
+<a href="https://github.com/Akhouri-Systems/ASNIPP/stargazers"><img src="readme/badge-star.svg" alt="Star ASNIPP on GitHub" height="28"></a>
+<a href="https://github.com/Akhouri-Systems/ASNIPP/forks"><img src="readme/badge-fork.svg" alt="Fork ASNIPP on GitHub" height="28"></a>
+<a href="https://github.com/Akhouri-Systems/ASNIPP/releases"><img src="readme/badge-releases.svg" alt="All ASNIPP releases" height="28"></a>
+<img src="readme/badge-platform.svg" alt="Platform: Windows" height="28">
 
 <br><br>
 
