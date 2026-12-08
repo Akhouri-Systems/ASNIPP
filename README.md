@@ -1,182 +1,83 @@
 <div align="center">
 
-<img src="banner.svg" alt="ASNIPP - The Windows Snipping Tool Killer" width="100%">
+<img src="readme/hero.svg" alt="ASNIPP - Dynamic Island capture suite" width="100%">
 
 <br><br>
 
-<a href="https://github.com/Akhouri-Systems/ASNIPP/releases/download/v1.0.0/ASNIPP_v1.zip"><img src="download.svg" alt="Download ASNIPP for Windows" width="420"></a>
-
-<sub>Direct download &nbsp;·&nbsp; no installer &nbsp;·&nbsp; extract the zip and run <code>ASNIPP_v1.exe</code></sub>
-
-<br><br>
-
-![Version](https://img.shields.io/badge/version-1.0.0-30d158?style=for-the-badge)
-&nbsp;
-![Platform](https://img.shields.io/badge/platform-Windows_10_/_11-0078d4?style=for-the-badge&logo=windows&logoColor=white)
-
-![Python](https://img.shields.io/badge/Python-3.12-3776ab?style=flat-square&logo=python&logoColor=white)
-![PyQt6](https://img.shields.io/badge/UI-PyQt6-41cd52?style=flat-square&logo=qt&logoColor=white)
-![Compiled with Nuitka](https://img.shields.io/badge/compiled_with-Nuitka-ff9f0a?style=flat-square)
+<a href="https://github.com/Akhouri-Systems/ASNIPP/releases/latest/download/ASNIPP_v1.zip"><img src="readme/download.svg" alt="Download ASNIPP for Windows" width="640"></a>
 
 <br>
 
-**[Download](https://github.com/Akhouri-Systems/ASNIPP/releases/download/v1.0.0/ASNIPP_v1.zip)** &nbsp;·&nbsp;
-**[Features](#-features)** &nbsp;·&nbsp;
-**[Shortcuts](#-keyboard-shortcuts)** &nbsp;·&nbsp;
-**[Run from source](#-run-from-source)** &nbsp;·&nbsp;
-**[FAQ](#-faq)**
+<a href="https://github.com/Akhouri-Systems/ASNIPP/stargazers"><img src="https://img.shields.io/github/stars/Akhouri-Systems/ASNIPP?style=for-the-badge&label=STARS&labelColor=000000&color=ffffff" alt="Stars"></a>
+<a href="https://github.com/Akhouri-Systems/ASNIPP/forks"><img src="https://img.shields.io/github/forks/Akhouri-Systems/ASNIPP?style=for-the-badge&label=FORKS&labelColor=000000&color=ffffff" alt="Forks"></a>
+<a href="https://github.com/Akhouri-Systems/ASNIPP/releases"><img src="https://img.shields.io/github/downloads/Akhouri-Systems/ASNIPP/total?style=for-the-badge&label=DOWNLOADS&labelColor=000000&color=ffffff" alt="Downloads"></a>
+<img src="https://img.shields.io/badge/PLATFORM-WINDOWS-000000?style=for-the-badge&labelColor=000000&color=ffffff" alt="Windows">
+
+<br><br>
+
+<a href="#why-asnipp"><img src="readme/nav-why-asnipp.svg" alt="Why ASNIPP"></a> <a href="#island"><img src="readme/nav-island.svg" alt="Island"></a> <a href="#screenshots"><img src="readme/nav-screenshots.svg" alt="Screenshots"></a> <a href="#photo-editor"><img src="readme/nav-photo-editor.svg" alt="Editor"></a> <a href="#recording"><img src="readme/nav-recording.svg" alt="Record"></a> <a href="#video-editor"><img src="readme/nav-video-editor.svg" alt="Video"></a> <a href="#live-drawing"><img src="readme/nav-live-drawing.svg" alt="Draw"></a> <a href="#tools"><img src="readme/nav-tools.svg" alt="Tools"></a> <a href="#spec-sheet"><img src="readme/nav-spec-sheet.svg" alt="Specs"></a> <a href="#shortcuts"><img src="readme/nav-shortcuts.svg" alt="Keys"></a> <a href="#honest-notes"><img src="readme/nav-honest-notes.svg" alt="Notes"></a>
 
 </div>
 
 <br>
 
----
+<img src="readme/stats.svg" alt="ASNIPP by the numbers" width="100%">
 
-## ✨ Features
+<br><br>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<a name="why-asnipp"></a>
+<img src="readme/sec01.svg" alt="Why ASNIPP" width="100%">
 
-### 📸 Capture
-- Region **photo**, **video** or full **screen**
-- Frozen-screen selection, like a real snipping tool
-- Auto-saved **and** copied to your clipboard
-- 📌 **Pin to screen**: floating, always-on-top screenshots
-
-### 🎥 Record
-- Smooth 30 FPS screen recording
-- 🔊 **System audio** + 🎙 **microphone**, with live level meters
-- Pause, restart and stop from the island
-- The ASNIPP UI never appears in your recording
-
-### ✏️ Live drawing
-- Pen, highlighter, arrow, rectangle, circle
-- Laser pointer and eraser
-- Auto-fade ink for presentations
-- Works **while recording**: your drawing goes into the video
-
-</td>
-<td width="50%" valign="top">
-
-### 🖌 Editor
-- Pen, highlighter, arrows, shapes, text
-- Pixelate to hide sensitive info
-- Crop with a visible grid and handles
-- Aspect ratios: 16:9, 9:16, 1:1, 4:5, 4:3
-- 🔍 **OCR**: extract text from any image
-
-### 🎞 Video tools
-- Trim, split and join clips
-- Looks and filters, brightness, contrast, saturation
-- Speed, reverse, rotate, flip, fade in/out
-- Export **MP4, AVI, WMV, MOV, GIF**
-
-### 🧰 Extras
-- 🎨 **Color picker** with a pixel magnifier
-- 📏 **Pixel ruler** with distance and angle
-- 📚 **Library** of your last 50 captures (favorites are kept forever)
-
-</td>
-</tr>
-</table>
-
----
-
-## ⌨️ Keyboard shortcuts
-
-| Shortcut | Action |
-|---|---|
-| <kbd>Win</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> &nbsp;/&nbsp; <kbd>PrtScn</kbd> &nbsp;/&nbsp; <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> | 📸 Photo capture |
-| <kbd>Win</kbd> + <kbd>Shift</kbd> + <kbd>R</kbd> | 🎥 Start video, press again to stop |
-| <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>D</kbd> | ✏️ Live screen drawing |
-| <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>P</kbd> | 🎨 Color picker + pixel ruler |
-| <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>L</kbd> | 📚 Capture library |
-| <kbd>Esc</kbd> | Cancel / close |
-
-> [!NOTE]
-> On first launch ASNIPP takes over **Win+Shift+S**, **Win+Shift+R** and **PrintScreen** from Windows Snipping Tool.
-> You can hand them back at any time: right-click the tray icon and untick **“Use Win+Shift+S for ASNIPP”**.
-
----
-
-## 📥 Install
-
-1. **[Download `ASNIPP_v1.zip`](https://github.com/Akhouri-Systems/ASNIPP/releases/download/v1.0.0/ASNIPP_v1.zip)**
-2. Extract it
-3. Run **`ASNIPP_v1.exe`**. No installer needed
-
-ASNIPP lives in the **system tray** (the `^` near the clock).
-Right-click the icon to turn on **Start with Windows**, which is off by default and starts silently in the tray.
-
-> [!TIP]
-> Windows SmartScreen may warn about a new, unsigned app. Click **More info → Run anyway**.
-
----
-
-## 🛠 Run from source
-
-```bash
-pip install PyQt6 mss opencv-python numpy
-
-# audio (optional)
-pip install sounddevice PyAudioWPatch imageio-ffmpeg
-
-# GIF export (optional)
-pip install pillow
-
-python asnipp.py
-```
-
-<details>
-<summary><b>Build the .exe with Nuitka</b></summary>
-
-```bat
-python -m nuitka --onefile --enable-plugin=pyqt6 --windows-console-mode=disable ^
-  --windows-icon-from-ico="asnipp.ico" --company-name="Akhouri Systems" ^
-  --product-name="ASNIPP_v1" --file-version=1.0.0 --product-version=1.0.0 ^
-  --file-description="Windows Snipping Tool Killer" ^
-  --include-package-data=imageio_ffmpeg --include-module=sounddevice ^
-  --include-package=pyaudiowpatch --output-filename=ASNIPP_v1.exe ^
-  --output-dir=build --assume-yes-for-downloads --remove-output asnipp.py
-```
-
-</details>
-
----
-
-## ❓ FAQ
-
-<details>
-<summary><b>Where are my captures saved?</b></summary>
 <br>
-Photos go to <code>Pictures\ASNIPP Pics</code> and videos to <code>Pictures\ASNIPP Vid</code>. Every capture is also listed in the in-app library.
-</details>
 
-<details>
-<summary><b>How do I get Windows Snipping Tool back?</b></summary>
+<a name="island"></a>
+<img src="readme/sec02.svg" alt="The island" width="100%">
+
 <br>
-Right-click the ASNIPP tray icon and untick <b>“Use Win+Shift+S for ASNIPP”</b>. Quitting ASNIPP also frees the shortcuts it was holding.
-</details>
 
-<details>
-<summary><b>There is no sound in my recording</b></summary>
+<a name="screenshots"></a>
+<img src="readme/sec03.svg" alt="Screenshots" width="100%">
+
 <br>
-Turn on 🔊 (system audio) and/or 🎙 (microphone) on the island <i>before</i> you start recording. Check that Windows allows apps to use your microphone.
-</details>
 
-<details>
-<summary><b>Does ASNIPP record my keystrokes?</b></summary>
+<a name="photo-editor"></a>
+<img src="readme/sec04.svg" alt="Photo editor" width="100%">
+
 <br>
-No. To claim Win+Shift+S it watches only the <kbd>S</kbd> and <kbd>R</kbd> keys while <kbd>Win</kbd> and <kbd>Shift</kbd> are held. Nothing is logged, stored or sent anywhere. ASNIPP works fully offline.
-</details>
 
----
+<a name="recording"></a>
+<img src="readme/sec05.svg" alt="Screen recording" width="100%">
 
-<div align="center">
+<br>
 
-Made with ❤️ by **Akhouri Systems**
+<a name="video-editor"></a>
+<img src="readme/sec06.svg" alt="Video editor" width="100%">
 
-⭐ If ASNIPP made your day easier, star the repo!
+<br>
 
-</div>
+<a name="live-drawing"></a>
+<img src="readme/sec07.svg" alt="Live drawing" width="100%">
+
+<br>
+
+<a name="tools"></a>
+<img src="readme/sec08.svg" alt="Colour picker, pin and Library" width="100%">
+
+<br>
+
+<a name="spec-sheet"></a>
+<img src="readme/sec09.svg" alt="Spec sheet" width="100%">
+
+<br>
+
+<a name="shortcuts"></a>
+<img src="readme/sec10.svg" alt="Keyboard shortcuts" width="100%">
+
+<br>
+
+<a name="honest-notes"></a>
+<img src="readme/sec11.svg" alt="Honest notes" width="100%">
+
+<br>
+
+<img src="readme/footer.svg" alt="An Akhouri Systems product" width="100%">
